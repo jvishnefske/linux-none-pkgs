@@ -8,6 +8,10 @@ on:
   schedule:
     - cron: "0 6 * * 1"
 
+# no job writes to the repository; the token only needs to read it
+permissions:
+  contents: read
+
 jobs:
   # the package names, from the flake's checks
   list:
